@@ -6,4 +6,6 @@ Here we briefly describe the data model of the odML. It is based on the idea of 
 
 We tried to keep the model as simple as possible while being flexible, allowing interoperability, and being customizable. The model defines four entities (Property, Section, Value, RootSection) who's relations and elements are shown in the figure below.
 
+![](http://www.g-node.org/projects/odml/erModel.png)
+
 Property and Section entities are the core of the odml. A Section contains Properties and can further have subsection thus building a tree-like structure. The model further does not control the content which is a risk, on the one hand, but offers the flexibility we consider essential.
