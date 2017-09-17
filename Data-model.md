@@ -1,6 +1,6 @@
 # Description of the odML data model
 
-Data exchange requires that also annoations, metadata, are exchanged. In oder to allow interoperability we need both a common (meta) data model, the format in which the metadata are exchanged, and a common terminology.
+Data exchange requires that also annoations, metadata, are exchanged. In oder to allow interoperability we need both a common (meta) data model, the format in which the metadata are exchanged, and a common [[terminology|Terminologies]].
 
 Here we briefly describe the data model of the odML. It is based on the idea of key-value pairs like temperature = 26°C.
 
