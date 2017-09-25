@@ -28,7 +28,7 @@ For annotation and sharing of data it is necessary to have a format that fulfill
 3. Open and freely available.
 4. Inherently extensible and flexible for science continually changes.
 5. More or less unrestricted i.e. it must/should not restrict the user or strictly require entries.
-odML aims to meet these requirements whereas, however, at some points some conventions have to be introduced. In our approach we distinctly separate format from content. If you want to know more about the format go to the [data model](http://www.g-node.org/projects/odml/structure). If you want to view the property definitions we suggest visit the [terminologies](http://www.g-node.org/projects/odml/terminologies/odml-terminologies).
+odML aims to meet these requirements whereas, however, at some points some conventions have to be introduced. In our approach we distinctly separate format from content. If you want to know more about the format go to the [[data model|data-model]]. If you want to view the property definitions we suggest visit the [[terminologies|terminologies]].
 
 # Related initiatives
 
