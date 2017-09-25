@@ -13,4 +13,4 @@ The terminologies (see below) generally define the names of properties, not thei
 * Otherwise simply create your own properties. These may not be recognized by other tools but your metadatum is stored!
 * If you further find that your created property is of general interest, please provide a definition and do not hesitate to send it to us. We would be happy to include it.
 
-For a list of so far defined terminologies see [here](http://portal.g-node.org/odml/terminologies/v1.0/terminologies.xml).
+A list of the so far defined terminologies can be found [here](http://portal.g-node.org/odml/terminologies/v1.0/terminologies.xml) while the source files are hosted at our [github pages](https://github.com/G-Node/odml-terminologies).
