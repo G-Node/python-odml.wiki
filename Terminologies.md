@@ -6,7 +6,7 @@ The terminologies are also under development. However, for a given version, we w
 
 # How to use:
 
-The terminologies (see below) generally define the names of properties, not their content. In very few cases we also define "values". This is mainly the case if the occurence of a certain property value requires more properties for further specification. One example for this would be the switching frequency on an amplifier used in an electrophysiological experiment. This property is only meaningful if the amplifier was used in a discontinuous operation mode.
+The terminologies (see below) generally define the names of properties, not their content. In very few cases we also define "values". This is mainly the case if the occurrence of a certain property value requires more properties for further specification. One example for this would be the switching frequency on an amplifier used in an electrophysiological experiment. This property is only meaningful if the amplifier was used in a discontinuous operation mode.
 
 * Please understand these names as suggestions!
 * Thus, if you find a property definition fitting your needs please use it.
